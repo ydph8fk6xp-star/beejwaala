@@ -1,0 +1,21 @@
+{
+  "name": "Beejwala",
+  "short_name": "Beejwala",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f2",
+  "theme_color": "#0f172a",
+  "description": "Native-feel Beejwala web app for seasonal seed discovery and crop planning.",
+  "icons": [
+    {
+      "src": "https://dummyimage.com/192x192/166534/ffffff&text=B",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://dummyimage.com/512x512/166534/ffffff&text=B",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
