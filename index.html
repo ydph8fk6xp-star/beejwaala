@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="Beejwala — a native-feel web app for discovering seeds, crop guides, and seasonal recommendations."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Beejwala | Native Web App</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Beejwala</h1>
+      <button id="installBtn" class="ghost" hidden>Install app</button>
+    </header>
+
+    <main class="app-shell">
+      <section class="hero card">
+        <h2>Grow smarter with seasonal seed picks</h2>
+        <p>
+          Explore crop recommendations tailored for your season, save favorites, and access guides even when you are offline.
+        </p>
+      </section>
+
+      <section class="controls card">
+        <label for="season">Select season</label>
+        <select id="season">
+          <option value="spring">Spring</option>
+          <option value="summer">Summer</option>
+          <option value="monsoon">Monsoon</option>
+          <option value="winter">Winter</option>
+        </select>
+      </section>
+
+      <section class="results card">
+        <div class="section-head">
+          <h3>Recommended seeds</h3>
+          <span id="statusBadge" class="badge">Online</span>
+        </div>
+        <ul id="seedList" class="seed-list" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <template id="seedTemplate">
+      <li class="seed-item">
+        <div>
+          <strong class="seed-name"></strong>
+          <p class="seed-note"></p>
+        </div>
+        <button class="save-btn" type="button">Save</button>
+      </li>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
